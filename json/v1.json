@@ -1,0 +1,384 @@
+[
+	{
+		"title": { "type": "h2", "value": "Organization Profile" },
+		"icon": "book",
+		"description": null,
+		"renderType": "flex",
+		"orientation": "column",
+		"col": null,
+		"type": "card",
+		"collapsed": null,
+		"components": [
+			{
+				"orientation": "block",
+				"icon": null,
+				"type": "text",
+				"content": [
+					{
+						"data": ["The Michael & Susan Dell Foundation is a private foundation focused on improving education, health, and economic stability globally, with significant activities in the US, India, and South Africa. Its mission includes supporting data-driven K-12 educational systems, global scholarships, pre-university education improvement, and market-based family financial stability models. As of 2022, it had assets exceeding $1.6 billion and provided over $118 million in grants."],
+						"type": "text",
+						"style": "bold"
+					}
+				]
+			}
+		],
+		"subBlocks": []
+	},
+	{
+		"title": null,
+		"icon": null,
+		"description": null,
+		"renderType": "grid",
+		"col": 2,
+		"type": "card",
+		"collapsed": null,
+		"components": [
+			{
+				"orientation": "block",
+				"icon": null,
+				"type": "text",
+				"content": [
+					{
+						"data": ["EIN"],
+						"type": "text",
+						"style": "bold"
+					},
+					{
+						"data": ["25-6065959"],
+						"type": "text",
+						"syle": "normal"
+					}
+				]
+			},
+			{
+				"orientation": "block",
+				"icon": null,
+				"type": "text",
+				"content": [
+					{
+						"data": ["Rahf Foundation"],
+						"type": "text",
+						"style": "bold"
+					},
+					{
+						"data": ["310 Grant St"],
+						"type": "text",
+						"style": "normal"
+					}
+				]
+			},
+			{
+				"orientation": "block",
+				"icon": null,
+				"type": "text",
+				"content": [
+					{
+						"data": ["NTEE Code"],
+						"type": "text",
+						"style": "bold"
+					},
+					{
+						"data": ["T20"],
+						"type": "text",
+						"style": "normal"
+					}
+				]
+			},
+			{
+				"orientation": "block",
+				"icon": null,
+				"type": "text",
+				"content": [
+					{
+						"data": ["Established Year"],
+						"type": "text",
+						"style": "bold"
+					},
+					{
+						"data": ["1965"],
+						"type": "text",
+						"style": "normal"
+					}
+				]
+			},
+
+			{
+				"description": null,
+				"orientation": "block",
+				"icon": null,
+				"type": "text",
+				"content": [
+					{
+						"data": ["Website"],
+						"type": "text",
+						"style": "bold"
+					},
+
+					{
+						"data": ["www.rahf.org"],
+						"type": "link",
+						"style": "normal"
+					}
+				]
+			},
+			{
+				"orientation": "block",
+				"icon": null,
+				"type": "text",
+				"content": [
+					{
+						"data": ["Overall Funding Available"],
+						"type": "text",
+						"style": "bold"
+					},
+					{
+						"data": ["$150,000"],
+						"type": "text",
+						"style": "normal"
+					}
+				]
+			}
+		],
+		"subBlocks": []
+	},
+	{
+		"title": { "type": "h2", "value": "Locations they work in" },
+		"icon": null,
+		"description": null,
+		"renderType": "flex",
+		"orientation": "row",
+		"col": null,
+		"type": "accordion",
+		"collapsed": true,
+		"components": [
+			{
+				"orientation": "block",
+				"icon": null,
+				"type": "badge",
+				"content": [
+					{
+						"data": ["Estonia", "Finland", "Germany"],
+						"type": "text",
+						"style": "normal"
+					}
+				]
+			}
+		],
+		"subBlocks": []
+	},
+	{
+		"title": { "type": "h2", "value": "Types of Organizations Funded" },
+		"description": null,
+		"icon": "tick",
+		"renderType": "flex",
+		"orientation": "column",
+		"col": null,
+		"type": "accordion",
+		"collapsed": true,
+		"components": [
+			{
+				"orientation": "block",
+				"icon": null,
+				"type": "unOrderedList",
+				"content": [
+					{
+						"data": ["Non profits", "Community Foundations", "Public Charities"],
+						"type": "text",
+						"style": "normal"
+					}
+				]
+			}
+		],
+		"subBlocks": []
+	},
+	{
+		"title": { "type": "h2", "value": "Types of Programs Funded" },
+		"description": null,
+		"icon": "tick",
+		"renderType": "flex",
+		"orientation": "column",
+		"col": null,
+		"type": "accordion",
+		"collapsed": true,
+		"components": [
+			{
+				"orientation": "block",
+				"icon": null,
+				"type": "unOrderedList",
+				"content": [
+					{
+						"data": ["K-12 Education", "Higher Education", "Community Development"],
+						"type": "text",
+						"style": "normal"
+					}
+				]
+			}
+		],
+		"subBlocks": []
+	},
+	{
+		"title": { "type": "h2", "value": "Past Grantee Snapshot" },
+		"description": null,
+		"icon": "tick",
+		"renderType": "flex",
+		"orientation": "column",
+		"col": null,
+		"type": "accordion",
+		"collapsed": true,
+		"components": [],
+		"subBlocks": [
+			{
+				"title": null,
+				"icon": null,
+				"description": null,
+				"renderType": "flex",
+				"orientation": "column",
+				"col": null,
+				"type": "card",
+				"collapsed": null,
+				"components": [
+					{
+						"orientation": "inline",
+						"icon": null,
+						"type": "text",
+						"content": [
+							{
+								"data": ["Grantee"],
+								"type": "text",
+								"style": "bold"
+							},
+							{
+								"data": ["Dell Medical School"],
+								"type": "text",
+								"style": "normal"
+							}
+						]
+					},
+					{
+						"orientation": "inline",
+						"icon": null,
+						"type": "text",
+						"content": [
+							{
+								"data": ["Year"],
+								"type": "text",
+								"style": "bold"
+							},
+							{
+								"data": ["2022"],
+								"type": "text",
+								"style": "normal"
+							}
+						]
+					},
+					{
+						"orientation": "inline",
+						"icon": null,
+						"type": "text",
+						"content": [
+							{
+								"data": ["Amount"],
+								"type": "text",
+								"style": "bold"
+							},
+							{
+								"data": ["$6,000,000"],
+								"type": "text",
+								"style": "normal"
+							}
+						]
+					}
+				],
+				"subBlocks": []
+			},
+			{
+				"title": null,
+				"icon": null,
+				"description": null,
+				"renderType": "flex",
+				"orientation": "column",
+				"col": null,
+				"type": "card",
+				"collapsed": null,
+				"components": [
+					{
+						"orientation": "inline",
+						"icon": null,
+						"type": "text",
+						"content": [
+							{
+								"data": ["Grantee"],
+								"type": "text",
+								"style": "bold"
+							},
+							{
+								"data": ["Dell Medical School"],
+								"type": "text",
+								"style": "normal"
+							}
+						]
+					},
+					{
+						"orientation": "inline",
+						"icon": null,
+						"type": "text",
+						"content": [
+							{
+								"data": ["Year"],
+								"type": "text",
+								"style": "bold"
+							},
+							{
+								"data": ["2022"],
+								"type": "text",
+								"style": "normal"
+							}
+						]
+					},
+					{
+						"orientation": "inline",
+						"icon": null,
+						"type": "text",
+						"content": [
+							{
+								"data": ["Amount"],
+								"type": "text",
+								"style": "bold"
+							},
+							{
+								"data": ["$6,000,000"],
+								"type": "text",
+								"style": "normal"
+							}
+						]
+					}
+				],
+				"subBlocks": []
+			}
+		]
+	},
+	{
+		"title": { "type": "h2", "value": "Leadership" },
+		"icon": "tick",
+		"description": null,
+		"renderType": "flex",
+		"orientation": "column",
+		"col": null,
+		"type": "accordion",
+		"collapsed": true,
+		"components": [
+			{
+				"orientation": "block",
+				"icon": null,
+				"type": "unOrderedList",
+				"content": [
+					{
+						"data": ["John Doe, CEO", "Jane Smith, CFO", "Alice Johnson, COO"],
+						"type": "text",
+						"style": "normal"
+					}
+				]
+			}
+		]
+	}
+]
